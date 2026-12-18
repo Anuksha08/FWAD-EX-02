@@ -30,6 +30,7 @@ STEP 8:
 Execute Django admin using localhost and create details for 10 entries
 
 PROGRAM:
+
 models.py:
 ```
 from django.db import models
